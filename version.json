@@ -1,4 +1,6 @@
 {
-  "version": "0.2.0-beta5",
-  "url": "https://github.com/TheXinnox/gridclash-updates/releases/latest"
+  "version": "0.2.0-beta6",
+  "url": "https://github.com/TheXinnox/gridclash-updates/releases/latest",
+  "download_url": "https://github.com/TheXinnox/gridclash-updates/releases/download/v0.2.0-beta6/DuelSworn-0.2.0-beta6-windows.zip",
+  "sha256": "48f641d30098b978d54535d418f1799d047c39fe6fa1fbe93249e45e00240afb"
 }
