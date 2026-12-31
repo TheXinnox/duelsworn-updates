@@ -1,7 +1,7 @@
 {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "url": "https://github.com/TheXinnox/gridclash-updates/releases/latest",
-  "download_url": "https://github.com/TheXinnox/gridclash-updates/releases/download/v0.6.0/DuelSworn-0.6.0-windows.zip",
-  "sha256": "e05a9e681df057133f2f4397427265fbe5413ddac9302f1ad2fc105ef16978ef",
-  "rules_version": 7
+  "download_url": "https://github.com/TheXinnox/gridclash-updates/releases/download/v0.7.0/DuelSworn-0.7.0-windows.zip",
+  "sha256": "6a5c261a1d38540b471be75a0e8ac487fb2e2aab026e3e3d7b3b7a3b9d06c25a",
+  "rules_version": 8
 }
